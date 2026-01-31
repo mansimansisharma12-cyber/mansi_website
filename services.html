@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | VS Global Accounting Solutions</title>
+    <meta name="description"
+        content="Explore our accounting services: Bookkeeping, Financial Reporting, and Tax Compliance for Canadian firms.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .service-card-detailed {
+            background: var(--white);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            transition: all var(--transition-speed);
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .service-card-detailed:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .service-header {
+            background: var(--primary-color);
+            padding: 2rem;
+            color: var(--white);
+        }
+
+        .service-header h2 {
+            color: var(--white);
+            font-size: 1.5rem;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .service-icon {
+            font-size: 2rem;
+        }
+
+        .service-body {
+            padding: 2rem;
+            flex: 1;
+        }
+
+        .service-body ul {
+            list-style-type: disc;
+            padding-left: 1.5rem;
+        }
+
+        .service-body li {
+            margin-bottom: 0.8rem;
+            color: var(--secondary-color);
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" class="logo">VS <span>Global</span></a>
+        <div class="mobile-menu-btn">☰</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="technologies.html">Technologies</a></li>
+                <li><a href="why-us.html">Why Us</a></li>
+                <li><a href="quote.html" class="btn btn-primary" style="padding: 0.5rem 1.5rem; color: white;">Get
+                        Quote</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="page-header">
+        <h1>Our Services</h1>
+        <p>Comprehensive accounting support tailored to your needs.</p>
+    </div>
+
+    <section>
+        <div class="grid-3">
+            <!-- Bookkeeping -->
+            <div class="service-card-detailed fade-in">
+                <div class="service-header">
+                    <h2><span class="service-icon">📊</span> Bookkeeping & Reconciliation</h2>
+                </div>
+                <div class="service-body">
+                    <ul>
+                        <li>Full-cycle bookkeeping</li>
+                        <li>Accounts payable management</li>
+                        <li>Accounts receivable management</li>
+                        <li>Bank reconciliations</li>
+                        <li>Credit card reconciliations</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Financial Reporting -->
+            <div class="service-card-detailed fade-in">
+                <div class="service-header">
+                    <h2><span class="service-icon">📈</span> Financial Reporting</h2>
+                </div>
+                <div class="service-body">
+                    <ul>
+                        <li>Accurate journal entries</li>
+                        <li>Budgeting and planning</li>
+                        <li>Financial forecasting</li>
+                        <li>Preparation of monthly, quarterly, and annual financial statements</li>
+                        <li>Variance analysis</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Tax Compliance -->
+            <div class="service-card-detailed fade-in">
+                <div class="service-header">
+                    <h2><span class="service-icon">🛡️</span> Tax Compliance</h2>
+                </div>
+                <div class="service-body">
+                    <ul>
+                        <li>Corporate tax return preparation (T2)</li>
+                        <li>GST/HST/PST filings</li>
+                        <li>Audit support Assistance</li>
+                        <li>Tax planning support</li>
+                        <li>Compliance reviews</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 4rem;">
+            <a href="quote.html" class="btn btn-primary">Request a Quote Today</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3>VS Global Accounting</h3>
+                <p>Reliable India-based remote outsourcing partner for Canadian CPA firms.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="technologies.html">Technologies</a></li>
+                    <li><a href="why-us.html">Why Us</a></li>
+                    <li><a href="quote.html">Get a Quote</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Contact Us</h3>
+                <p><strong>Email:</strong> vs.globalaccounting@yahoo.com</p>
+                <p><strong>Phone:</strong> 09877077287</p>
+                <p><strong>Location:</strong> Chandigarh, India</p>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; <span id="current-year"></span> VS Global Accounting Solutions. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

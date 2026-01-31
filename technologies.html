@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technology Expertise | VS Global Accounting Solutions</title>
+    <meta name="description"
+        content="We are proficient in industry-leading accounting software including QuickBooks, Caseware, Taxprep, Profile, and Sage.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .tech-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .tech-card {
+            background: var(--white);
+            padding: 2.5rem;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid #e2e8f0;
+            transition: all var(--transition-speed);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 150px;
+        }
+
+        .tech-card:hover {
+            border-color: var(--accent-color);
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .tech-name {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--secondary-color);
+        }
+
+        .security-section {
+            margin-top: 5rem;
+            background: #f1f5f9;
+            padding: 4rem;
+            border-radius: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" class="logo">VS <span>Global</span></a>
+        <div class="mobile-menu-btn">☰</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="technologies.html" class="active">Technologies</a></li>
+                <li><a href="why-us.html">Why Us</a></li>
+                <li><a href="quote.html" class="btn btn-primary" style="padding: 0.5rem 1.5rem; color: white;">Get
+                        Quote</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="page-header">
+        <h1>Technology Expertise</h1>
+        <p>Proficient in industry-standard accounting platforms.</p>
+    </div>
+
+    <section>
+        <div class="tech-grid fade-in">
+            <div class="tech-card">
+                <span class="tech-name">QuickBooks</span>
+            </div>
+            <div class="tech-card">
+                <span class="tech-name">Caseware</span>
+            </div>
+            <div class="tech-card">
+                <span class="tech-name">Taxprep</span>
+            </div>
+            <div class="tech-card">
+                <span class="tech-name">Profile</span>
+            </div>
+            <div class="tech-card">
+                <span class="tech-name">Sage</span>
+            </div>
+        </div>
+
+        <div class="security-section fade-in">
+            <h2>Data Security First</h2>
+            <p style="max-width: 600px; margin: 1rem auto; color: var(--secondary-color);">
+                We follow strict data security, confidentiality, and access-control protocols for all remote
+                engagements. Your clients' data is safe with us.
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3>VS Global Accounting</h3>
+                <p>Reliable India-based remote outsourcing partner for Canadian CPA firms.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="technologies.html">Technologies</a></li>
+                    <li><a href="why-us.html">Why Us</a></li>
+                    <li><a href="quote.html">Get a Quote</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Contact Us</h3>
+                <p><strong>Email:</strong> vs.globalaccounting@yahoo.com</p>
+                <p><strong>Phone:</strong> 09877077287</p>
+                <p><strong>Location:</strong> Chandigarh, India</p>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; <span id="current-year"></span> VS Global Accounting Solutions. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
